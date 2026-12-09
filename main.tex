@@ -1,0 +1,76 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{setspace}
+
+\geometry{
+  top=2.5cm,
+  bottom=2.5cm,
+  left=3cm,
+  right=2.5cm,
+  headheight=15pt
+}
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\captionsetup{justification=centering}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  pdftitle={Sprawozdanie -- abonamentowy catering dietetyczny dla zwierząt},
+  pdfauthor={Zespół projektowy}
+}
+\renewcommand{\arraystretch}{1.25}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Zajmij miejsce nazw studenta i przedmiotu przed ostateczną wersją.
+\title{
+  {\Large Sprawozdanie z projektu}\\[6mm]
+  Abonamentowy catering dietetyczny dla zwierząt z alergiami\\
+  \textit{Spółka z ograniczoną odpowiedzialnością}
+}
+\author{
+  Zespół projektowy\\
+  Nazwa uczelni, kierunek, rok studiów\\
+  Nazwa przedmiotu
+}
+\date{Rok akademicki 2026/2027}
+
+\begin{document}
+
+\maketitle
+\pagenumbering{roman}
+
+\tableofcontents
+\clearpage
+\listoftables
+\clearpage
+\listoffigures
+\clearpage
+
+\pagenumbering{arabic}
+
+\include{rozdzial1}
+\include{rozdzial2}
+\include{rozdzial3}
+\include{rozdzial4}
+\include{rozdzial5}
+\appendix
+\include{zalaczniki}
+
+\end{document}
