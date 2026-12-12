@@ -6,6 +6,7 @@
 \usepackage{lmodern}
 \usepackage{geometry}
 \usepackage{graphicx}
+\usepackage{pdfpages}
 \usepackage{float}
 \usepackage{booktabs}
 \usepackage{longtable}
@@ -36,6 +37,8 @@
   pdfauthor={Zespół projektowy}
 }
 \renewcommand{\arraystretch}{1.25}
+\newcommand{\podpisImienny}[1]{\raisebox{-0.2em}{\includegraphics[page=#1,height=1.55em]{podpisy_projekt.pdf}}}
+\newcommand{\podpisZarzadu}{\mbox{\podpisImienny{1}\enspace\podpisImienny{2}}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 
 % Zajmij miejsce nazw studenta i przedmiotu przed ostateczną wersją.
@@ -59,8 +62,6 @@
 \tableofcontents
 \clearpage
 \listoftables
-\clearpage
-\listoffigures
 \clearpage
 
 \pagenumbering{arabic}
