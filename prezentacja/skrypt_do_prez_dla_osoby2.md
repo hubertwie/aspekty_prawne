@@ -1,16 +1,14 @@
 # PupilFit Catering — skrypt osoby 2
 
-Twoja część obejmuje **slajdy 3–8**. Zaplanuj **około 6 minut** na wypowiedź i pokaz formularza. Czas na pytania dolicz osobno. Tekst pod każdym tytułem możesz powiedzieć własnymi słowami. Wskazówki zapisane kursywą są dla Ciebie.
+Twoja część obejmuje **slajdy 5–10**. Zaplanuj **około 6 minut** na wypowiedź i pokaz formularza. Czas na pytania dolicz osobno. Tekst pod każdym tytułem możesz powiedzieć własnymi słowami. Wskazówki zapisane kursywą są dla Ciebie.
 
-Przed próbą uruchom prezentację według [instrukcji](JAK_URUCHOMIC.md). Strzałka **→** na klawiaturze lub u dołu ekranu przechodzi do kolejnego kroku, a **←** cofa. Na slajdach 4, 5 i 6 dwa kliknięcia odsłaniają kolejne etapy. Na slajdzie 7 jedno kliknięcie zmienia omawiany wniosek. Możesz też wybrać etap bezpośrednio, klikając jego nazwę. **F** przełącza pełny ekran.
+Przed próbą uruchom prezentację według [instrukcji](JAK_URUCHOMIC.md). Strzałka **→** na klawiaturze lub u dołu ekranu przechodzi do kolejnego kroku, a **←** cofa. Na slajdach 6, 7 i 8 dwa kliknięcia odsłaniają kolejne etapy. Na slajdzie 9 jedno kliknięcie zmienia omawiany wniosek. Możesz też wybrać etap bezpośrednio, klikając jego nazwę. **F** przełącza pełny ekran.
 
-## Slajdy 1 i 2 — otwarcie i przekazanie głosu
+## Slajdy 1–4 — otwarcie i część osoby 1
 
-Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespół tworzą Patryk Mikos, Hubert Wierzbicki, Szymon Król i Adam Czakon. Przygotowaliśmy projekt PupilFit Catering, czyli abonamentowej dostawy karmy dla zwierząt z alergiami pokarmowymi. Na początek oddaję głos osobie, która przedstawi pomysł i naszych klientów”.
+*To część [osoby 1](skrypt_do_prez_dla_osoby1.md). Swoją wypowiedź zacznij, gdy skończy i na ekranie będzie slajd 5.*
 
-*Slajd 2 to miejsce na część osoby 1. Swoją właściwą wypowiedź zacznij, gdy skończy i na ekranie będzie slajd 3.*
-
-## Slajd 3 — Dlaczego spółka z o.o.? · około 45 sekund
+## Slajd 5 — Dlaczego spółka z o.o.? · około 45 sekund
 
 „Kuchnię finansujemy we czworo. Chcemy, żeby każdy miał równy głos, a umowy z dostawcami i klientami zawierała jedna firma. Dlatego wybraliśmy spółkę z ograniczoną odpowiedzialnością”.
 
@@ -18,7 +16,7 @@ Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespó
 
 „Każdy wnosi 2500 zł i obejmuje 25 udziałów po 100 zł. Razem mamy 10 tysięcy złotych kapitału. Gdyby trzeba było wycofać wadliwą partię karmy, za zobowiązania odpowiada spółka swoim majątkiem. W jednoosobowej działalności odpowiadałby właściciel, a pozostałe trzy osoby nie mogłyby objąć udziałów. Ceną naszego wyboru są pełne księgi i sprawozdania finansowe. Wszyscy czterej jesteśmy wspólnikami. Spółkę reprezentują razem Patryk Mikos, prezes, i Hubert Wierzbicki, członek zarządu”.
 
-## Slajd 4 — Od umowy do wpisu w KRS · około 60 sekund
+## Slajd 6 — Od umowy do wpisu w KRS · około 60 sekund
 
 **Umowa · pierwszy widok.** „14 grudnia wszyscy czterej podpisujemy umowę przez S24. Wnosimy pieniądze i odpowiada nam wzorzec umowy, więc możemy to zrobić przez internet, bez wizyty u notariusza. Po ostatnim podpisie powstaje spółka w organizacji. Powołujemy zarząd i wpłacamy wkłady”.
 
@@ -26,7 +24,7 @@ Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespó
 
 **→ Wpis.** „Wpis zaplanowaliśmy na 15 grudnia. Z tą chwilą spółka uzyskuje osobowość prawną. Na podstawie danych z KRS otrzymuje NIP i REGON, więc omijamy osobne wizyty w gminie i GUS. Patryk aktywuje skrzynkę do e-Doręczeń”.
 
-## Slajd 5 — Pierwsze zgłoszenia po wpisie · około 55 sekund
+## Slajd 7 — Pierwsze zgłoszenia po wpisie · około 55 sekund
 
 **CRBR · pierwszy widok.** „Po wpisie i nadaniu NIP zgłaszamy beneficjentów rzeczywistych. Każdy ma dokładnie 25% udziałów i głosów. Sprawdziliśmy też umowę spółki i to, czy wspólników wiążą porozumienia dotyczące głosowania. W naszym projekcie nikt nie ma dodatkowych uprawnień dających kontrolę. Po udokumentowaniu tych ustaleń wskazujemy Patryka i Huberta jako osoby zajmujące wyższe stanowiska kierownicze. Obaj podpisują jedno zgłoszenie. Mamy na to 14 dni roboczych od wpisu, czyli do 8 stycznia”.
 
@@ -34,7 +32,7 @@ Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespó
 
 **→ Urząd skarbowy.** „Numer rachunku i miejsce przechowywania ksiąg podajemy na NIP-8. Termin w naszym przypadku to 5 stycznia, czyli 21 dni od wpisu. W tym samym urzędzie rozliczamy podatek od zawarcia umowy. Pokażę naszą deklarację”.
 
-## Slajd 6 — Ile podatku od umowy? · około 65 sekund
+## Slajd 8 — Ile podatku od umowy? · około 65 sekund
 
 **Kapitał · pierwszy widok.** „To fragment drugiej strony wypełnionej deklaracji PCC-3. Pole 49 pokazuje 10 tysięcy złotych. Skąd ta liczba? Z naszej umowy spółki, po 2500 zł od każdego wspólnika”.
 
@@ -46,9 +44,9 @@ Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespó
 
 „Podatnikiem jest spółka. Tu widać podpisy osób, które ją reprezentują, Patryka Mikosa i Huberta Wierzbickiego”.
 
-*Zamknij formularz przyciskiem „Zamknij” lub klawiszem Esc. Dopiero teraz naciśnij →, żeby przejść do slajdu 7.*
+*Zamknij formularz przyciskiem „Zamknij” lub klawiszem Esc. Dopiero teraz naciśnij →, żeby przejść do slajdu 9.*
 
-## Slajd 7 — Dwa wnioski do weterynarii · około 65 sekund
+## Slajd 9 — Dwa wnioski do weterynarii · około 65 sekund
 
 **Wpis zakładu paszowego · pierwszy widok.** „Spółka już istnieje. Co jeszcze musi się wydarzyć, zanim ugotujemy pierwszą partię karmy? 11 stycznia składamy dwa wnioski do Powiatowego Lekarza Weterynarii w Krakowie, co najmniej 30 dni przed planowanym startem. Pierwszy dotyczy wpisu kuchni do rejestru zakładów paszowych. Podajemy adres przy Warmijskiej 1 i opisujemy, co tam robimy. Sami gotujemy, pakujemy i sprzedajemy karmę”.
 
@@ -56,7 +54,7 @@ Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespó
 
 *Wskaż pasek „Opakowania · BDO” pod wnioskami.* „Karmę wprowadzamy na rynek we własnych opakowaniach. Równolegle składamy więc wniosek o wpis do BDO do marszałka województwa małopolskiego. Jako mikroprzedsiębiorca płacimy 200 zł”.
 
-## Slajd 8 — Przed pierwszą dostawą · około 50 sekund
+## Slajd 10 — Przed pierwszą dostawą · około 50 sekund
 
 *Wiersze z datami pojawiają się automatycznie. Przejdź do kolejnego slajdu dopiero po przekazaniu głosu.*
 
@@ -66,7 +64,7 @@ Jeżeli otwierasz spotkanie, na slajdzie 1 powiedz: „Dzień dobry. Nasz zespó
 
 Pierwszą dostawę planujemy na 1 marca pod warunkiem uzyskania zatwierdzenia produkcji i wpisu do BDO. Wiemy już, kiedy możemy ruszyć. Teraz osoba 3 pokaże, ilu abonentów potrzeba, żeby firma pokryła koszty”.
 
-*→ Slajd 9, „Miejsce dla osób 3 i 4”.*
+*→ Slajd 11, „Miejsce dla osób 3 i 4”.*
 
 ## Pytania, które mogą paść po prezentacji
 
@@ -81,7 +79,7 @@ Pierwszą dostawę planujemy na 1 marca pod warunkiem uzyskania zatwierdzenia pr
 
 ## Materiał do próby
 
-Do próby wystarczą trzy pytania z podziału zadań. Dlaczego ta forma pasuje do czterech założycieli? Jak dojść od podpisania umowy do pierwszej legalnej dostawy? Jak z danych w umowie wyliczyć kwotę na wypełnionym PCC-3? Przećwicz te odpowiedzi z włączonym pokazem i zmierz czas od slajdu 3 do przekazania głosu. [Podział zadań](../5.png) · [Kryteria wystąpienia](../4.jpg)
+Do próby wystarczą trzy pytania z podziału zadań. Dlaczego ta forma pasuje do czterech założycieli? Jak dojść od podpisania umowy do pierwszej legalnej dostawy? Jak z danych w umowie wyliczyć kwotę na wypełnionym PCC-3? Przećwicz te odpowiedzi z włączonym pokazem i zmierz czas od slajdu 5 do przekazania głosu. [Podział zadań](../5.png) · [Kryteria wystąpienia](../4.jpg)
 
 | Gdy padnie pytanie o… | Gdzie pokazać odpowiedź w sprawozdaniu |
 | --- | --- |
@@ -94,6 +92,6 @@ Do próby wystarczą trzy pytania z podziału zadań. Dlaczego ta forma pasuje d
 
 Numery załączników znajdziesz w spisie treści. [Sprawozdanie PupilFit Catering](../main.pdf)
 
-Wzór użyty na slajdzie 6 i druki omawiane na slajdzie 7 można porównać z materiałami urzędowymi. [Deklaracja PCC-3(6)](https://podatki.gov.pl/media/1crptyvc/pcc-3-06-08.pdf) · [Druki PIW w Krakowie](https://krakow.piw.gov.pl/pasze-i-utylizacja-2/)
+Wzór użyty na slajdzie 8 i druki omawiane na slajdzie 9 można porównać z materiałami urzędowymi. [Deklaracja PCC-3(6)](https://podatki.gov.pl/media/1crptyvc/pcc-3-06-08.pdf) · [Druki PIW w Krakowie](https://krakow.piw.gov.pl/pasze-i-utylizacja-2/)
 
 Zdjęcie na slajdzie tytułowym wykonała Karen Arnold. Udostępniono je na licencji CC0. [Zdjęcie w Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden-retriever-dog-1362597631o6g.jpg)

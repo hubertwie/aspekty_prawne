@@ -768,3 +768,13 @@ dialog img {
     transition: none !important;
   }
 }
+
+/* Slajdy osoby 1 */
+.allergens { margin-top: 1cqw; }
+.allergens .date-row { grid-template-columns: 1fr 2fr; padding: 0.9cqw 0; }
+.allergens b { font: 400 3.4cqw/1 var(--serif); color: var(--orange); }
+.source { font-size: 1.15cqw; margin-top: 0.8cqw; }
+@media (max-width: 700px) and (max-aspect-ratio: 1/1) {
+  .allergens b { font-size: 30px; }
+  .source { font-size: 12px; }
+}
