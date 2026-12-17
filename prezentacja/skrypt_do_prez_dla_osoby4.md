@@ -1,40 +1,28 @@
-# PupilFit Catering — skrypt osoby 4 (Zatrudnienie)
+# PupilFit Catering — skrypt osoby 4
 
-Twoja część to **slajdy 14–16** (końcówka prezentacji, po osobie 3), około **3 minut**. Czas na pytania dolicz osobno. Tekst pod każdym tytułem możesz powiedzieć własnymi słowami. Wskazówki zapisane kursywą są dla Ciebie.
+## Slajd — Kogo zatrudniamy na start?
 
-Strzałka **→** na klawiaturze lub u dołu ekranu odsłania kolejny krok na slajdzie i przechodzi dalej, a **←** cofa. **F** przełącza pełny ekran.
+„Wiemy już, ile abonentów potrzebujemy, żeby wyjść na plus. Teraz krótko o tym, kto to wszystko ugotuje i obsłuży.
 
-## Slajdy 11–13 — część osoby 3
+Na start 1 marca potrzebujemy trzech osób na stałe i grafika przed otwarciem. W kuchni zatrudniamy kucharkę na pełny etat za 5400 złotych brutto — pilnuje receptur, czystości i tego, żeby alergeny się nie mieszały. Do tego pakowacz na pół etatu za 2700 złotych, który porcjuje i etykietuje paczki.
 
-*Swoją wypowiedź zacznij, gdy osoba 3 skończy omawiać opłacalność i przekaże Ci głos, a na ekranie pojawi się slajd 14.*
+Trzecia osoba zajmuje się obsługą klientów — odpisuje na wiadomości, zmienia diety i przyjmuje reklamacje, około 60 godzin w miesiącu po 36 złotych. Wcześniej, w styczniu, płacimy też grafikowi 4000 złotych za logo, etykiety i poradnik dla opiekunów. Stały zespół razem ze składkami kosztuje nas około 12 240 złotych miesięcznie”.
 
-## Slajd 14 — Kogo potrzebujemy na start? · około 55 sekund
+## Slajd — Dlaczego takie umowy?
 
-**Zespół stały · pierwszy widok.** „Wiemy już, ile abonentów potrzebujemy, żeby firma wyszła na zero. Teraz pokażę, kto to wszystko ugotuje, spakuje i obsłuży. Na start 1 marca 2027 roku potrzebujemy trzech osób do stałych zadań oraz grafika do projektu przed uruchomieniem kuchni”.
+**Umowa o pracę · pierwszy widok.** „Formę umowy dopasowaliśmy do tego, jak wygląda praca. Kucharka i pakowacz pracują u nas w kuchni, w konkretnych godzinach i pod naszym nadzorem, więc muszą mieć umowę o pracę. Na start dajemy trzymiesięczny okres próbny”.
 
-**→ Produkcja i pakowanie.** „Pierwsza osoba to kucharka produkcji, Anna Wolska, na pełny etat za 5400 złotych brutto. Przygotowuje posiłki według receptur, pilnuje rozdziału alergenów, higieny. Druga osoba to pakowacz ręczny, Piotr Lis, na pół etatu za 2700 złotych brutto. Porcjuje karmę, etykietuje paczki i szykuje wysyłki”.
+**→ Umowa zlecenia.** „Obsługa klientów działa zdalnie. Zleceniobiorca sam wybiera, kiedy odpisuje — ważne, żeby zrobił to w jeden dzień roboczy. Nie ma tu stałego kierownictwa, więc wystarcza umowa zlecenia. Gdybyśmy kazali mu siedzieć na dyżurze od 8 do 16, trzeba by dać etat”.
 
-**→ Obsługa i projekt graficzny.** „Trzecia osoba to Ewa Baran od obsługi abonentów — odbiera zgłoszenia o alergiach, zmiany w subskrypcjach i reklamacje, szacunkowo 60 godzin miesięcznie po 36 złotych za godzinę. Przed startem zatrudniliśmy też grafika, Tomasza Borka, za 4000 złotych brutto, żeby stworzył logo, etykiety i poradnik PDF dla opiekunów”.
+**→ Umowa o dzieło.** „Przy grafiku chodzi o gotowy efekt, czyli konkretny utwór. Podpisujemy umowę o dzieło z przeniesieniem praw autorskich, żebyśmy mogli legalnie drukować etykiety. Przy 50 procentach kosztów uzyskania przychodu zaliczka na podatek wynosi 240 złotych, więc grafik dostaje 3760 złotych na rękę”.
 
-*Wskaż podsumowanie kosztów na dole slajdu.*
+## Slajd — Od rekrutacji do pierwszego dnia
 
-„Łączny koszt stałego trzyosobowego zespołu razem ze składkami pracodawcy to około 12 240 złotych miesięcznie. Wszystkie stawki przewyższają założoną płacę minimalną na 2027 rok”.
+„Z grafikiem ruszamy już 4 stycznia, a 15 lutego odbieramy pliki protokołem.
 
-## Slajd 15 — Dlaczego takie formy umów? · około 65 sekund
+Z resztą zespołu umowy podpisujemy 24 lutego. Zanim ktokolwiek wejdzie do kuchni, kierujemy go na badania lekarskie i szkolenie BHP — za wszystko płaci spółka. W pierwszym tygodniu po starcie, najpóźniej do 8 marca, zgłaszamy ludzi do ZUS na formularzu ZUA, wręczamy informację o warunkach zatrudnienia i zakładamy akta osobowe.
 
-**Umowa o pracę · pierwszy widok.** „Dobór umów wynika wprost ze sposobu wykonywania zadań. Kucharka i pakowacz pracują w naszej kuchni przy Warmijskiej, w z góry ustalonych godzinach i pod bezpośrednim nadzorem zarządu. Tutaj prawo wymaga umowy o pracę — dajemy najpierw trzymiesięczny okres próbny, a potem umowę na czas nieokreślony”.
-
-**→ Umowa zlecenia.** „Inaczej wygląda obsługa abonentów. Ewa pracuje zdalnie i sama wybiera godziny, w których odpisuje klientom — ma na to jeden dzień roboczy. Nie ma tu stałego kierownictwa, więc stosujemy umowę zlecenia. Gdybyśmy zaczęli wymagać dyżurów w konkretnych godzinach, musielibyśmy zamienić ją na etat”.
-
-**→ Umowa o dzieło z 50% KUP.** „Przy grafiku chodziło o konkretny, jednorazowy rezultat, czyli utwór w rozumieniu prawa autorskiego. Dlatego zawarliśmy umowę o dzieło z pisemnym przeniesieniem praw autorskich na spółkę, żeby legalnie drukować etykiety. Spełniliśmy warunki dla 50% kosztów uzyskania przychodu, więc od 4000 złotych brutto zaliczka na PIT wynosi 240 złotych, a grafik dostaje 3760 złotych na rękę”.
-
-## Slajd 16 — Formalności przed startem i podsumowanie · około 50 sekund
-
-**Przed 1 marca · pierwszy widok.** „Żeby zespół mógł legalnie ruszyć 1 marca, umowy podpisujemy 24 lutego. Przed dopuszczeniem do kuchni wysyłamy kucharkę i pakowacza na wstępne badania lekarskie, badania sanitarno-epidemiologiczne oraz szkolenie BHP — koszty pokrywa spółka”.
-
-**→ Pierwszy tydzień pracy.** „W ciągu siedmiu dni od startu, czyli do 8 marca, zgłaszamy zatrudnionych do ubezpieczeń na ZUS ZUA, przekazujemy pracownikom pisemną informację o warunkach zatrudnienia i zakładamy akta osobowe”.
-
-**→ Zamknięcie prezentacji.** „Podsumowując: mamy dopiętą recepturę pod psy z alergiami, zarejestrowaną spółkę z o.o. z zatwierdzoną kuchnią, policzony próg opłacalności i skompletowany zespół na start. Dziękujemy za uwagę i chętnie odpowiemy na pytania”.
+Na tym kończymy naszą prezentację. Dzięki za uwagę — jeśli macie pytania, śmiało”.
 
 ## Pytania, które mogą paść po prezentacji
 
