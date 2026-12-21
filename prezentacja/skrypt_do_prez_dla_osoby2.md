@@ -30,7 +30,7 @@ Przed próbą uruchom prezentację według [instrukcji](JAK_URUCHOMIC.md). Strza
 
 **→ Bank.** „16 grudnia Patryk i Hubert otwierają rachunek spółki. W banku przedstawiają umowę spółki, dane z KRS i dokumenty tożsamości”.
 
-**→ Urząd skarbowy.** „Numer rachunku i miejsce przechowywania ksiąg podajemy na NIP-8. Termin w naszym przypadku to 5 stycznia, czyli 21 dni od wpisu. W tym samym urzędzie rozliczamy podatek od zawarcia umowy. Pokażę naszą deklarację”.
+**→ Urząd skarbowy.** „Numer rachunku i miejsce przechowywania ksiąg podajemy na NIP-8. Termin w naszym przypadku to 5 stycznia, czyli 21 dni od wpisu. Do końca grudnia mamy też czas na ZAW-RD. Obaj członkowie zarządu podpisują je 16 grudnia, bo wybieramy estoński CIT od założenia spółki. W tym samym urzędzie rozliczamy podatek od zawarcia umowy. Pokażę naszą deklarację”.
 
 ## Slajd 8 — Ile podatku od umowy? · około 65 sekund
 
@@ -62,9 +62,9 @@ Przed próbą uruchom prezentację według [instrukcji](JAK_URUCHOMIC.md). Strza
 
 1 marca pracę zaczynają trzy osoby. Aktualizujemy dane spółki na NIP-8, a każdą z tych osób zgłaszamy do ubezpieczeń na ZUS ZUA. Siedem dni od objęcia ubezpieczeniem daje nam termin do 8 marca. Zgłoszenie spółki jako płatnika ZUS przygotowuje z danych KRS i NIP-8.
 
-Pierwszą dostawę planujemy na 1 marca pod warunkiem uzyskania zatwierdzenia produkcji i wpisu do BDO. Wiemy już, kiedy możemy ruszyć. Teraz osoba 3 pokaże, ilu abonentów potrzeba, żeby firma pokryła koszty”.
+Pierwszą dostawę planujemy na 1 marca pod warunkiem uzyskania zatwierdzenia produkcji i wpisu do BDO. Wiemy już, kiedy możemy ruszyć. Teraz osoba 3 porówna klasyczny i estoński CIT oraz wyjaśni, dlaczego wybraliśmy ten drugi”.
 
-*→ Slajd 11, „Miejsce dla osób 3 i 4”.*
+*→ Slajd 11, „Klasyczny CIT czy estoński CIT?”.*
 
 ## Pytania, które mogą paść po prezentacji
 
@@ -74,19 +74,21 @@ Pierwszą dostawę planujemy na 1 marca pod warunkiem uzyskania zatwierdzenia pr
 - **Dlaczego ominęliście notariusza i CEIDG?** S24 pozwala wspólnikom zawrzeć umowę na urzędowym wzorcu online przy wkładach pieniężnych. Rejestrem dla naszej spółki jest KRS. Przy aporcie na start albo własnych postanowieniach wykraczających poza wzorzec wybralibyśmy umowę notarialną i Portal Rejestrów Sądowych.
 - **Co, jeśli 1 marca wciąż czekacie na decyzję weterynaryjną?** Przesuwamy produkcję objętą zatwierdzeniem oraz pierwszą dostawę. Samo złożenie wniosku i upływ 30 dni nie wystarczą.
 - **Co klient sprawdzi przed zamówieniem?** W sklepie pokazujemy m.in. dla jakiego zwierzęcia jest karma, jej skład i sposób użycia. Nazwa „dietetyczna” wymaga zgodności receptury i oznakowania z odpowiednim przeznaczeniem żywieniowym. Samo pominięcie składnika nie uzasadnia obietnicy leczenia alergii.
+- **Czy można dostarczać schłodzoną karmę raz w tygodniu?** Tak, jeśli badania receptury w docelowym opakowaniu potwierdzą trwałość aż do podania ostatniej porcji. Uwzględniamy także czas przed wysyłką i czas przewozu. Przy krótszej trwałości potrzebne będą mniejsze, częstsze dostawy i ponowna kalkulacja kosztów.
 - **Jak można odnaleźć wadliwą partię?** Numer partii łączy dostawę surowca i zapis obróbki z konkretnymi porcjami. Dzięki temu wiadomo, których abonentów powiadomić.
 - **Co składa się na koszty omawianej rejestracji?** W naszym harmonogramie są m.in. opłata sądowa 250 zł, podatek PCC 49 zł, opłata za wpis mikroprzedsiębiorcy do BDO 200 zł i opłata skarbowa 10 zł za decyzję dotyczącą produkcji z materiału zwierzęcego. Kapitał zakładowy to środki spółki.
 
 ## Materiał do próby
 
-Do próby wystarczą trzy pytania z podziału zadań. Dlaczego ta forma pasuje do czterech założycieli? Jak dojść od podpisania umowy do pierwszej legalnej dostawy? Jak z danych w umowie wyliczyć kwotę na wypełnionym PCC-3? Przećwicz te odpowiedzi z włączonym pokazem i zmierz czas od slajdu 5 do przekazania głosu. [Podział zadań](../5.png) · [Kryteria wystąpienia](../4.jpg)
+Do próby wystarczą trzy pytania z podziału zadań. Dlaczego ta forma pasuje do czterech założycieli? Jak dojść od podpisania umowy do pierwszej legalnej dostawy? Jak z danych w umowie wyliczyć kwotę na wypełnionym PCC-3? Przećwicz te odpowiedzi z włączonym pokazem i zmierz czas od slajdu 5 do przekazania głosu.
 
 | Gdy padnie pytanie o… | Gdzie pokazać odpowiedź w sprawozdaniu |
 | --- | --- |
 | Kapitał, głosy i reprezentację | Rozdział 2.1, umowa w A.1 i lista wspólników w A.2 |
 | Kolejność czynności, instytucje i terminy | Tabela 2.1 w rozdziale 2.2 |
 | Dokumenty do KRS i zgłoszenie beneficjentów | A.2 oraz A.3 i A.14 |
-| Obliczenie i podpisy na PCC-3 | A.4, strony 22–24 w liczniku PDF |
+| Obliczenie i podpisy na PCC-3 | Załącznik A.4, strony 1–3 deklaracji (strona 2 zawiera obliczenie, strona 3 podpisy) |
+| Wybór estońskiego CIT i zgłoszony okres | Wypełniony ZAW-RD w A.15 |
 | Wnioski weterynaryjne i opakowania | Rozdział 2.3, A.5–A.6 oraz druki i kody w A.11–A.12 |
 | NIP-8, VAT-R i zgłoszenia do ZUS | A.7–A.10 oraz aktualizacja NIP-8 w A.13 |
 

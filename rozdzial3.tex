@@ -23,9 +23,9 @@ Podatek płaci się od dochodu, czyli przychodów pomniejszonych o koszty ich uz
 niezależnie od tego, czy zysk zostanie wypłacony, czy pozostanie w spółce.
 
 \textbf{Stawki.} Stawka podstawowa wynosi 19\%. Stawkę 9\% stosuje się do dochodów innych
-niż zyski kapitałowe (np. z dywidend lub sprzedaży udziałów), jeżeli przychody
+niż zyski kapitałowe, np. ze sprzedaży karmy, jeżeli przychody
 w bieżącym roku nie przekroczyły równowartości 2~mln euro, a spółka jest małym podatnikiem
-albo rozpoczyna działalność.
+albo rozpoczyna działalność. Limit bieżących przychodów dla roku krótszego lub dłuższego niż 12 miesięcy przelicza się proporcjonalnie do liczby pełnych okresów 30-dniowych.\footnote{\href{https://podatki.gov.pl/podatki-firmowe/cit/cit-klasyczny/informacje-podstawowe-cit-klasyczny}{Ministerstwo Finansów, zasady klasycznego CIT}.}
 
 \textbf{Rozliczanie.} W trakcie roku spółka wpłaca zaliczki miesięczne, a mały lub
 rozpoczynający działalność podatnik może wybrać zaliczki kwartalne. Po zakończeniu roku
@@ -110,23 +110,29 @@ wraz ze wzrostem liczby zamówień będzie powiększany.
 
 \subsection{Przewidywane przychody}
 
-Przyjmujemy orientacyjnie abonament w cenie około 420~zł miesięcznie oraz od 150 do 200
-abonentów po okresie rozruchu. Daje to około \textbf{0,8--1,0~mln zł przychodów rocznie}.
-W pierwszym roku przychody będą niższe, ponieważ spółka rozpoczyna działalność w marcu
-i dopiero pozyskuje klientów.
+Cena miesięcznego abonamentu z dostawą wynosi w modelu 420~zł brutto.
+Przyjmujemy stawkę VAT 8\% dla gotowej karmy spełniającej warunki dla pasz.
+Wartość netto jednej sprzedaży po zaokrągleniu wynosi 388,89~zł.
+Przy 150--200 abonentach przez pełne 12 miesięcy klienci zapłacą łącznie
+756\,000--1\,008\,000~zł brutto, co odpowiada około 700--933 tys.~zł przychodu netto.
+Spółkę zakładamy w grudniu 2026~r. Sprzedaż planujemy od marca 2027~r.,
+a docelową liczbę klientów osiągniemy dopiero po rozruchu.\footnote{Założenie do modelu na podstawie
+\href{https://eureka.mf.gov.pl/informacje/podglad/641638}{WIS dotyczącej pełnoporcjowej karmy, baza Ministerstwa Finansów}.}
 
-To znacznie mniej niż limit dla małego podatnika, wynoszący równowartość 2~mln euro
-(w 2027~r. około 8,7~mln zł). Przy takiej skali spółka może więc korzystać z niższej,
-10-procentowej stawki estońskiego CIT. W klasycznym CIT odpowiadałaby jej stawka 9\%,
-jednak podatek byłby należny również od zysku pozostawionego w firmie.
+Pierwszy rok podatkowy rozpoczynamy 14 grudnia 2026~r., wraz z zawarciem umowy
+i wniesieniem wkładów, i kończymy 31 grudnia 2027~r. zgodnie z §~17 umowy.
+Wybieramy ryczałt od początku tego roku, więc stawkę 10\% na start uzasadnia
+status podatnika rozpoczynającego działalność. W zawiadomieniu ZAW-RD wskazujemy
+cztery kolejne lata podatkowe, od 14.12.2026 do 31.12.2030. W następnych latach
+ocenimy stawkę na podstawie rzeczywistej sprzedaży z poprzedniego roku.\footnote{\href{https://podatki.gov.pl/podatki-firmowe/cit/cit-estonski/informacje-podstawowe-cit-estonski}{Ministerstwo Finansów, zasady estońskiego CIT}
+oraz \href{https://podatki.gov.pl/media/w5jd3rd0/zaw-rd_-2-06.pdf}{urzędowy wzór ZAW-RD(2)}.}
 
 \subsection{Korzyści i ograniczenia}
 
 \begin{itemize}[leftmargin=*]
 \item \textbf{Łatwiejsze finansowanie rozwoju.} Zatrzymany zysk można w całości przeznaczyć
 na sprzęt kuchenny, chłodnie i pozyskiwanie klientów.
-\item \textbf{Niższe łączne opodatkowanie.} Przy wypłacie 100\,000~zł zysku obciążenie
-spółki i wspólników wynosi około 20\,000~zł, a w klasycznym CIT około 26\,000~zł.
+\item \textbf{Niższe łączne opodatkowanie.} Przy podziale 100\,000~zł zysku w estońskim CIT spółka płaci 10\,000~zł, a wspólnicy łącznie 10\,000~zł PIT po odliczeniu. W klasycznym CIT od 100\,000~zł dochodu przed podatkiem spółka płaci 9000~zł. Wypłata pozostałych 91\,000~zł oznacza 17\,290~zł PIT wspólników.
 \item \textbf{Zgodność z planami spółki.} Wzrost liczby klientów pozwoli uzasadnić
 zwiększanie zatrudnienia, którego wymaga ta forma.
 \end{itemize}
@@ -135,3 +141,44 @@ Wadą estońskiego CIT są dodatkowe warunki. Spółka musi pilnować zwłaszcza
 zatrudnienia, ponieważ planowany na start zespół trzeba będzie z czasem powiększyć.
 Uznajemy jednak, że możliwość reinwestowania nieopodatkowanego zysku jest dla młodej firmy
 ważniejsza niż prostsze zasady klasycznego CIT.
+
+\section{Próg rentowności i wynik miesięczny}
+\label{sec:rentownosc}
+
+Jednostką kalkulacji jest jeden aktywny abonament przez miesiąc, ze średnią porcją
+jak w przykładzie Bruna. Dostawy odbywają się co tydzień (średnio $52/12$ dostawy
+miesięcznie). Przyjmujemy obecny skład zespołu i ceny netto kosztów zakupowych.
+Kwoty poza wynagrodzeniami to założenia budżetowe do sprawdzenia po uzyskaniu
+ofert od dostawców i po pierwszych dostawach.
+
+\begin{table}[H]
+\centering\small
+\caption{Miesięczne koszty przyjęte do kalkulacji abonamentu}
+\label{tab:koszt-abonamentu}
+\begin{tabularx}{\textwidth}{@{}Yr@{}}
+\toprule Pozycja & Kwota (zł) \\ \midrule
+\multicolumn{2}{@{}l}{\textbf{Koszty zmienne na abonenta}}\\
+Indyk, składniki roślinne, olej i mieszanka mineralno-witaminowa & 150,00\\
+Pojemniki na porcje, etykiety i opakowania transportowe & 28,00\\
+Dostawa chłodnicza (15 zł na jedną cotygodniową paczkę) & 65,00\\
+\textbf{Razem na abonenta} & \textbf{243,00}\\ \midrule
+\multicolumn{2}{@{}l}{\textbf{Koszty stałe całej firmy w miesiącu}}\\
+Zespół wraz ze składkami pracodawcy (rozdział~\ref{chap:zatrudnienie}) & 12\,242,18\\
+Czynsz za kuchnię & 5500,00\\
+Media i chłodzenie przy zakładanej skali produkcji & 1700,00\\
+Obsługa administracyjna, oprogramowanie i ubezpieczenie & 1100,00\\
+Amortyzacja i serwis sprzętu & 1000,00\\
+Promocja i pozyskanie klientów & 1200,00\\
+\textbf{Razem w miesiącu} & \textbf{22\,742,18}\\ \bottomrule
+\end{tabularx}
+\end{table}
+
+Z jednego abonamentu na pokrycie kosztów stałych zostaje
+$388{,}89-243{,}00=145{,}89$~zł. Dzielenie $22\,742{,}18/145{,}89$
+daje około 155,89, więc potrzeba \textbf{156 aktywnych abonentów}.
+Miesięczny wynik operacyjny przed podatkiem obliczamy mnożąc 145,89~zł przez
+liczbę abonentów i odejmując koszty stałe. Przy 150 abonentach otrzymujemy
+\textbf{858,68~zł straty}, przy 156 abonentach 16,66~zł nadwyżki,
+a przy 200 abonentach \textbf{6435,82~zł nadwyżki}. Jednorazowe koszty
+uruchomienia, w tym 4000~zł za projekt grafika, wymagają odrębnego finansowania.
+Model opisuje zwykły miesiąc sprzedaży przy obecnej obsadzie.
